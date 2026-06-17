@@ -1,0 +1,9 @@
+policy_id,customer_id,vehicle_make,vehicle_model,vehicle_year,fuel_type,cover_type,annual_premium,start_date,end_date,broker
+POL-0000001,CUST-0000001,Ford,Focus,2020,Petrol,Comprehensive,780.50,2024-06-01,2025-06-01,Direct Line
+POL-0000002,CUST-0000002, volkswagen,Golf,2022,Diesel,Third Party Fire & Theft,920.00,2024-09-01,2025-09-01,Admiral
+POL-0000003,CUST-0000003,BMW,1 Series,2021,Petrol,Comprehensive,1250.00,2024-03-01,2025-03-01,
+POL-0000004,CUST-0000004,Toyota,Yaris,2023,Hybrid,Comprehensive,540.00,2025-01-01,2026-01-01,Aviva
+POL-0000005,CUST-0000005,FORD,Fiesta,,Petrol,Third Party Only,380.00,2024-11-01,2025-11-01,Hastings
+POL-0000006,CUST-0000006,Vauxhall,Corsa,2022,Petrol,Comprehensive,620.00,2024-07-01,2025-07-01,Churchill
+POL-0000007,CUST-0000007,Nissan,Qashqai,2019,Diesel,Comprehensive,890.00,2024-04-01,2025-04-01,AXA
+POL-0000008,CUST-0000008,Mercedes,A-Class,2023,Petrol,Comprehensive,1450.00,2025-02-01,2026-02-01,LV=

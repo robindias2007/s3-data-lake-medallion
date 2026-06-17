@@ -1,0 +1,9 @@
+customer_id,first_name,last_name,date_of_birth,city,postcode,email,phone,licence_years,ncd_years
+CUST-0000001,James,Smith,1985-03-22,Manchester,M1 4AB,james.smith42@gmail.com,07234567890,12,8
+CUST-0000002,Olivia,Jones,1990-11-15,London,SW1A 1CD,olivia.jones103@outlook.co.uk,07345678901,7,5
+CUST-0000003,,Williams,15/06/1978,Birmingham,B1 1EF,emily.williams88@gmail.com,07456789012,20,12
+CUST-0000004,Mohammed,Patel,1995-07-30,Leeds,,mohammed.patel55@gmail.com,07567890123,4,3
+CUST-0000005,HARRY,Brown,1982-12-01,Liverpool,L1 8IJ,harry.brown201@gmail.com,07678901234,15,9
+CUST-0000006,Amelia, seivad,1988-04-18,Bristol,BS1 6KL,amelia.davies77@gmail.com,,9,6
+CUST-0000007,Oliver,Taylor,1970-09-25,Sheffield,S1 2MN,oliver.taylor12@gmail.com,07890123456,30,15
+CUST-0000008,Isla,Wilson,1993-01-10,Newcastle,NE1 7OP,isla.wilson444@gmail.com,07901234567,5,4

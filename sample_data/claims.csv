@@ -1,0 +1,11 @@
+claim_id,policy_id,claim_date,claim_type,description,claim_amount,settled_amount,status,assessor_id,fraud_flag,incident_postcode,witness_count
+CLM-00000001,POL-0234521,2025-01-15,Accident,Accident incident - ref 1,4500.50,3200.00,Settled,ASR-0042,N,M1 4AB,2
+CLM-00000002,POL-0089234,2025-02-03,Theft,Theft incident - ref 2,15000.00,0.00,Open,ASR-0108,N,SW1A 1CD,0
+CLM-00000003,POL-0156789,,Windscreen,Windscreen incident - ref 3,320.00,320.00,Settled,ASR-0015,N,B1 1EF,1
+CLM-00000004,POL-0345612,2025-03-10,Fire,Fire incident - ref 4,-2500.00,0.00,Under Investigation,ASR-0067,Y,LS1 5GH,0
+CLM-00000005,POL-0012345,2025-04-22,Third Party,Third Party incident - ref 5,8900.00,6200.00,Settled,ASR-0023,N,L1 8IJ,3
+CLM-00000006,,2025-05-01,Vandalism,Vandalism incident - ref 6,1200.00,0.00,Open,ASR-0091,N,BS1 6KL,1
+CLM-00000007,POL-0456789,2028-01-15,Accident,Accident incident - ref 7,12000.00,0.00,Rejected,,N,S1 2MN,2
+CLM-00000008,POL-0234521,2025-06-18,Accident,Accident incident - ref 8,4500.50,3200.00,Settled,ASR-0042,N,M1 4AB,2
+CLM-00000009,POL-0078901,01-07-2025,Flood,Flood incident - ref 9,25000.00,0.00,Under Investigation,ASR-0155,Y,NE1 7OP,0
+CLM-00000010,POL-0189012,2025-08-30,Theft,Theft incident - ref 10,9800.00,9800.00,Settled,ASR-0034,N,M1 4QR,1
